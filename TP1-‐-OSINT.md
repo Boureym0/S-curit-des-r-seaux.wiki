@@ -20,4 +20,5 @@ Voici la configuration de SEToolkit dans l'invite de commande pour copier la pag
 
 ### Page copiée
 
+
 <img width="2392" height="1471" alt="image" src="https://github.com/user-attachments/assets/5bc2b845-0eae-4407-ac42-05045b380744" />
